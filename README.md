@@ -10,7 +10,11 @@ Designed for minimal system overhead and distraction-free gaming.
 
 [Latest Release](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest) · [Release Notes](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases) · [SHA256](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/SHA256SUMS.txt)
 
+![Free Analyzer overlay at the top center of the game screen](assets/gameplay.png)
+
 ## Features
+
+![Compact overlay showing FPS and GPU, CPU, RAM and VRAM usage](assets/overlay.png)
 
 - Real-time FPS monitoring
 - GPU and CPU utilization
