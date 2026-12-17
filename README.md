@@ -1,70 +1,81 @@
-<div align="center">
-
 # ORBIT GAMING Free Analyzer
 
-**Five performance metrics. One compact, two-line overlay.**
+**Real-time gaming performance monitoring. Completely free.**
 
-See your frame rate and system usage while you play. Free Analyzer runs from the Windows system tray and displays the overlay when a supported game is in focus.
+ORBIT Free Analyzer is a lightweight, real-time gaming performance monitor for Windows, featuring automatic game detection, FPS tracking, GPU and CPU utilization, RAM and VRAM monitoring, and a customizable in-game overlay.
 
-<a href="https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/OrbitFreeAnalyzer-0.1.11-win-x64-Setup.exe"><img alt="Download the latest Windows x64 installer" src="https://img.shields.io/badge/Download%20for%20Windows%20x64-173E76?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+Designed for minimal system overhead and distraction-free gaming.
 
-[Latest release](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest) · [SHA-256 checksum](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/SHA256SUMS.txt) · [All releases](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases)
+[![Download](https://img.shields.io/badge/Download_for_Windows_x64-173E76?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/OrbitFreeAnalyzer-0.1.11-win-x64-Setup.exe)
 
-</div>
+[Latest Release](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest) · [Release Notes](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases) · [SHA256](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/SHA256SUMS.txt)
 
-## What you can monitor
+## Features
 
-- **FPS** shows the frame rate reported through PresentMon.
-- **GPU and CPU** show processor utilization.
-- **RAM and VRAM** show system and graphics memory usage.
+- Real-time FPS monitoring
+- GPU and CPU utilization
+- RAM and VRAM monitoring
+- Automatic game detection
+- Customizable overlay size and position
+- Light and Dark themes
+- Integrated software updates
+- Low resource consumption
+- Offline monitoring
 
-The overlay supports light and dark themes and uses continuous bars for the four utilization metrics. Choose the top or bottom of your screen, adjust the scale from 50% to 150%, or hide the overlay without closing the app. Your preferences are saved locally.
-
-## System requirements
+## System Requirements
 
 | Component | Requirement |
-| --- | --- |
-| Operating system | Windows x64 with support for .NET 10. The runtime is included. |
-| Graphics | Compatible Windows GPU counters and DXGI or NVIDIA NVML for GPU and dedicated VRAM readings. |
-| Frame rate | Access to Windows performance tracing for PresentMon 2.6.0. Some standard accounts lack this permission. |
-| Internet | Required for downloads and update checks. Monitoring works offline. |
+|---|---|
+| Operating System | Windows x64 |
+| Graphics | Compatible NVIDIA, AMD or Intel GPU |
+| Internet Connection | Required for downloads and updates |
+| Additional Runtime | Included |
 
-## Install or update
+## Installation
 
-1. Download the [latest installer](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/OrbitFreeAnalyzer-0.1.11-win-x64-Setup.exe) and [SHA256SUMS.txt](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/SHA256SUMS.txt).
-2. Open PowerShell in your download folder and run the command below. Compare the full hash with the entry in `SHA256SUMS.txt`. Stop if they differ.
+1. Download the latest installer.
+2. Run the setup and follow the installation instructions.
+3. Launch ORBIT GAMING Free Analyzer.
+4. Start your game.
 
-   ```powershell
-   Get-FileHash .\OrbitFreeAnalyzer-0.1.11-win-x64-Setup.exe -Algorithm SHA256
-   ```
+The overlay will automatically appear when a supported game is detected.
 
-3. Exit Free Analyzer from the tray if it is running. Run Setup, review the agreement and follow the prompts. Setup needs administrator approval to install under Program Files. Existing machine-wide installations can be updated in place. For older per-user installations, uninstall the old copy first and keep your preferences.
-4. Launch **Orbit Gaming Free Analyzer** from the Start menu. Minimize the window to the tray, then focus your game. Left-click the tray icon to reopen Shortcuts. Settings includes Start With Windows and Theme Switch.
+## Keyboard Shortcuts
 
-> [!IMPORTANT]
-> The installer does not yet have an Authenticode signature. Windows may display an unknown publisher warning. Download only from this repository and verify the checksum before proceeding.
+| Function | Shortcut |
+|---|---|
+| Show / Hide Overlay | `F9` |
+| Increase Size | `+` |
+| Decrease Size | `−` |
+| Top Position | `Page Up` |
+| Bottom Position | `Page Down` |
 
-## Keyboard shortcuts
+Numeric keypad shortcuts are also supported.
 
-Shortcuts are active while a recognized game is in focus.
+## Updates
 
-| Key | Action |
-| --- | --- |
-| **F9** | Hide or show the overlay |
-| **+** or **Numpad +** | Increase scale by 5 percentage points |
-| **−** or **Numpad −** | Decrease scale by 5 percentage points |
-| **Page Up** | Move to the top center |
-| **Page Down** | Move to the bottom center |
+Open **Settings → Check for Updates** to download the latest available version.
 
-Use the main plus and minus keys without Shift. On a keyboard with a shared `=/+` key, press `=` to increase the scale.
+Updates are verified using cryptographically signed manifests and SHA-256 integrity checks.
 
-## Compatibility and updates
+## Compatibility
 
-Free Analyzer starts without requesting administrator rights. Games running with elevated privileges may prevent shortcuts from working. Some games, exclusive fullscreen modes and anti-cheat policies can limit detection, monitoring or overlay visibility. Follow the game's rules and keep security protections enabled. Unavailable readings appear as **N/A**.
+Some games, graphics drivers, anti-cheat systems and exclusive fullscreen modes may restrict monitoring or overlay functionality.
 
-If the app fails to open or the previous updater reports a verification error, install 0.1.11 manually. Starting with 0.1.9, close games, left-click the tray icon and select **Settings > Check for Updates**. The app checks the latest GitHub release, verifies its signed manifest and checks the installer SHA-256. Download and installation each require confirmation. Windows requests administrator approval for installation.
+Keyboard shortcuts may be unavailable in games running with elevated privileges. FPS monitoring requires access to Windows performance tracing. Unsupported metrics are displayed as **N/A**.
+
+## Security
+
+The installer is not currently Authenticode-signed. Windows may display an unknown publisher warning during installation.
+
+Always download from this official repository and verify the installer checksum.
 
 ## License
 
-ORBIT GAMING Free Analyzer is free to use and proprietary. This repository distributes compiled releases and user documentation. The license agreement, third-party notices and component licenses are available on the **About** page.
+ORBIT GAMING Free Analyzer is completely free to use and remains proprietary software.
 
+Third-party licenses and legal notices are available within the application.
+
+---
+
+**© 2026 ORBIT GAMING. All rights reserved.**
