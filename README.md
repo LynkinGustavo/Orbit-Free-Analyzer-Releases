@@ -6,7 +6,7 @@ ORBIT Free Analyzer is a lightweight, real-time gaming performance monitor for W
 
 Designed for minimal system overhead and distraction-free gaming.
 
-[![Download](https://img.shields.io/badge/Download_for_Windows_x64-173E76?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/OrbitFreeAnalyzer-0.1.11-win-x64-Setup.exe)
+[![Download](https://img.shields.io/badge/Download_for_Windows_x64-173E76?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/OrbitFreeAnalyzer-0.1.12-win-x64-Setup.exe)
 
 [Latest Release](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest) · [Release Notes](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases) · [SHA256](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/SHA256SUMS.txt)
 
@@ -48,13 +48,14 @@ The overlay will automatically appear when a supported game is detected.
 
 | Function | Shortcut |
 |---|---|
+| Screenshot | `F8` |
 | Show / Hide Overlay | `F9` |
 | Increase Size | `+` |
 | Decrease Size | `−` |
 | Top Position | `Page Up` |
 | Bottom Position | `Page Down` |
 
-Numeric keypad shortcuts are also supported.
+F8 saves the entire game monitor, including the visible overlay, as a PNG in `Pictures/ORBIT/<game process>`. Other visible windows and notifications may also appear in the screenshot. Numeric keypad shortcuts are supported for resizing.
 
 ## Updates
 
