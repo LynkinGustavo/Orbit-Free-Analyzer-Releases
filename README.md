@@ -6,7 +6,7 @@ ORBIT Free Analyzer is a lightweight, real-time gaming performance monitor for W
 
 Designed for minimal system overhead and distraction-free gaming.
 
-[![Download](https://img.shields.io/badge/Download_for_Windows_x64-173E76?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/OrbitFreeAnalyzer-0.1.12-win-x64-Setup.exe)
+[![Download](https://img.shields.io/badge/Download_for_Windows_x64-173E76?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/OrbitFreeAnalyzer-0.1.13-win-x64-Setup.exe)
 
 [Latest Release](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest) · [Release Notes](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases) · [SHA256](https://github.com/LynkinGustavo/Orbit-Free-Analyzer-Releases/releases/latest/download/SHA256SUMS.txt)
 
@@ -18,9 +18,10 @@ Designed for minimal system overhead and distraction-free gaming.
 
 - Real-time FPS monitoring
 - GPU and CPU utilization
-- RAM and VRAM monitoring
+- RAM and VRAM usage in GB and percent
 - Automatic game detection
 - Customizable overlay size and position
+- Full-monitor screenshots with a save confirmation
 - Light and Dark themes
 - Integrated software updates
 - Low resource consumption
@@ -39,7 +40,7 @@ Designed for minimal system overhead and distraction-free gaming.
 
 1. Download the latest installer.
 2. Run the setup and follow the installation instructions.
-3. Launch ORBIT GAMING Free Analyzer.
+3. Leave **Open Orbit Free Analyzer** checked to launch it when setup finishes, or clear it to open the app later from the Start menu.
 4. Start your game.
 
 The overlay will automatically appear when a supported game is detected.
@@ -55,19 +56,19 @@ The overlay will automatically appear when a supported game is detected.
 | Top Position | `Page Up` |
 | Bottom Position | `Page Down` |
 
-F8 saves the entire game monitor, including the visible overlay, as a PNG in `Pictures/ORBIT/<game process>`. Other visible windows and notifications may also appear in the screenshot. Numeric keypad shortcuts are supported for resizing.
+F8 saves the entire game monitor, including the visible overlay, as a PNG in `Pictures/ORBIT/<game process>`. The **Screenshot Saved** message appears after the file is saved. Other visible windows and notifications may also appear in the screenshot. Numeric keypad shortcuts are supported for resizing.
 
 ## Updates
 
 Open **Settings → Check for Updates** to download the latest available version.
 
-Updates are verified using cryptographically signed manifests and SHA-256 integrity checks.
+Updates are verified using cryptographically signed manifests and SHA-256 integrity checks. Free Analyzer reopens automatically after a successful in-app update.
 
 ## Compatibility
 
 Some games, graphics drivers, anti-cheat systems and exclusive fullscreen modes may restrict monitoring or overlay functionality.
 
-Keyboard shortcuts may be unavailable in games running with elevated privileges. FPS monitoring requires access to Windows performance tracing. Unsupported metrics are displayed as **N/A**.
+If shortcuts do not respond in a game running with elevated privileges, select **Settings → Administrator Mode → Restart as Administrator** and approve the Windows prompt. This applies only to the current session. Normal startup does not request elevation. FPS monitoring requires access to Windows performance tracing. Unsupported metrics are displayed as **N/A**.
 
 ## Security
 
